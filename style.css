@@ -1,0 +1,65 @@
+body {
+  font-family: Poppins, sans-serif;
+  background: linear-gradient(120deg, #6a11cb, #2575fc);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app-container {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(8px);
+  padding: 2rem;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  width: 70%;
+}
+
+button {
+  background: #00ffcc;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00bfa6;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+li {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.filters {
+  margin-top: 1rem;
+  text-align: center;
+}
